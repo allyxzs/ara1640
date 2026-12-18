@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="370" viewBox="0 0 980 370">
+<rect width="100%" height="100%" fill="#070b14"/>
+<text x="30" y="42" fill="#fff" font-size="26" font-family="sans-serif">ARA 1640 · Astronomy-Chemistry Bridge — demo</text>
+<text x="30" y="90" fill="#dbeafe" font-size="15">wien_peak_nm</text><rect x="300" y="70" width="426.2" height="26" rx="8" fill="#818cf8"/><text x="736.2" y="90" fill="#fff" font-size="15">499.6552</text>
+<text x="30" y="142" fill="#dbeafe" font-size="15">doppler_shift_nm</text><rect x="300" y="122" width="8.0" height="26" rx="8" fill="#f472b6"/><text x="318.0" y="142" fill="#fff" font-size="15">0.2627</text>
+<text x="30" y="194" fill="#dbeafe" font-size="15">observed_wavelength_nm</text><rect x="300" y="174" width="560.0" height="26" rx="8" fill="#818cf8"/><text x="870.0" y="194" fill="#fff" font-size="15">656.5627</text>
+<text x="30" y="246" fill="#dbeafe" font-size="15">spectral_class_index</text><rect x="300" y="226" width="8.0" height="26" rx="8" fill="#f472b6"/><text x="318.0" y="246" fill="#fff" font-size="15">5.8</text>
+<text x="30" y="298" fill="#dbeafe" font-size="15">metal_fraction_proxy</text><rect x="300" y="278" width="59.7" height="26" rx="8" fill="#818cf8"/><text x="369.7" y="298" fill="#fff" font-size="15">70</text>
+</svg>
